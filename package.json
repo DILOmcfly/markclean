@@ -1,0 +1,57 @@
+{
+  "name": "@aura-tools/markclean",
+  "version": "0.1.0",
+  "description": "🧹 CLI tool that sanitizes and fixes messy Markdown. Pipe-friendly, composable, zero-nonsense.",
+  "type": "module",
+  "bin": {
+    "markclean": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "markdown",
+    "sanitizer",
+    "linter",
+    "cli",
+    "markdown-fix",
+    "markdown-clean"
+  ],
+  "author": "Diego Farango",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DILOmcfly/markclean"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "dependencies": {
+    "commander": "^13.0.0"
+  }
+}
